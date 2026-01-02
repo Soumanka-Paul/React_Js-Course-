@@ -1,0 +1,18 @@
+// Batch Update in useState//
+-------------------------------------
+import React from 'react'
+import {useState} from 'react'
+
+const App =()=>{
+    const [num,setNum] = useState(10);
+    const btnClicked = ()=>{
+        setNum(prev=>(prev+1))
+        setNum(prev=>(prev+1))    // OutPut will be :- 10,13,16,19.......
+        setNum(prev=>(prev+1))
+}
+    return(
+   <h1> {num} </h1>
+   <button onClick={btnClicked}>Click Here </button>
+    )
+}
+export default App

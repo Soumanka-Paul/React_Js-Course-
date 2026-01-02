@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* 2️⃣ Set up base font and background */
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  background-color: gray;
+ }
+ input{
+  margin:20px;
+  padding: 20px;
+  color: black;
+ }
